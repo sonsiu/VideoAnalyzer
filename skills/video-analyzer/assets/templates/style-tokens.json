@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "template",
+  "units": {
+    "time": "seconds",
+    "position": "fraction of frame width/height from top-left",
+    "size": "fraction of frame height",
+    "color": "hex sRGB"
+  },
+  "tokens": {
+    "REPLACE_GROUP_layout_typography_color_motion_camera_or_sound": {
+      "REPLACE_TOKEN_NAME": {
+        "value": null,
+        "unit": "REPLACE_UNIT",
+        "range": null,
+        "basis": "REPLACE_MEASURED_ESTIMATED_OR_PROPOSED",
+        "derivation": "REPLACE_HOW_THE_VALUE_WAS_OBTAINED",
+        "evidence_ids": [],
+        "rule_ids": [],
+        "confidence": "REPLACE_HIGH_MEDIUM_OR_LOW",
+        "lock": "REPLACE_FIXED_OR_ADJUSTABLE"
+      }
+    }
+  }
+}

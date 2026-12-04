@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "status": "template",
+  "sources": [
+    {
+      "id": "REPLACE_SOURCE_ID",
+      "origin": "REPLACE_FILENAME_OR_URL",
+      "access_location": null,
+      "duration_seconds": null,
+      "width": null,
+      "height": null,
+      "fps": null,
+      "audio_present": null,
+      "inspection_methods": [],
+      "limitations": [],
+      "reuse_permissions": "unknown"
+    }
+  ],
+  "observations": [
+    {
+      "id": "REPLACE_EVIDENCE_ID",
+      "source_id": "REPLACE_SOURCE_ID",
+      "start_seconds": null,
+      "end_seconds": null,
+      "description": "REPLACE_OBSERVABLE_FINDING",
+      "classification": "observed",
+      "inspection_method": "REPLACE_ACTUAL_METHOD",
+      "local_evidence_paths": [],
+      "confidence": "REPLACE_HIGH_MEDIUM_OR_LOW",
+      "confidence_reason": "REPLACE_REASON",
+      "rule_ids": []
+    }
+  ],
+  "rules": [
+    {
+      "id": "REPLACE_RULE_ID",
+      "description": "REPLACE_REUSABLE_RULE",
+      "classification": "inferred",
+      "evidence_ids": [],
+      "sources_supporting": [],
+      "exceptions": [],
+      "confidence": "REPLACE_HIGH_MEDIUM_OR_LOW",
+      "confidence_reason": "REPLACE_REASON"
+    }
+  ],
+  "limitations": [],
+  "unresolved_conflicts": []
+}
