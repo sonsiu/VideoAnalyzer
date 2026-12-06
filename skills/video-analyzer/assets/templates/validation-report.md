@@ -18,9 +18,21 @@ REPLACE_WITH_STACK_VERSIONS_RESOLUTION_FPS_DURATION_RENDER_COMMAND_AND_OUTPUT_PA
 
 ## Representative sequence
 
-| ID | Rule ID | Reference evidence | Output evidence | Result (match / mismatch / not checked) | Impact | Correction |
+Principles:
+
+| ID | Principle rule ID | Reference evidence | Output evidence | Result (achieved / not achieved / not checked) | Impact | Correction |
 | --- | --- | --- | --- | --- | --- | --- |
 | V-01 | REPLACE_RULE_ID | REPLACE_EVIDENCE | REPLACE_OUTPUT_FRAME_OR_CLIP | REPLACE_RESULT | REPLACE_IMPACT | REPLACE_CORRECTION |
+
+Signature-free check:
+
+| Signature | Checked in (render, script, assets, file names) | Result (absent / found) |
+| --- | --- | --- |
+| REPLACE_SIGNATURE | REPLACE_WHERE | REPLACE_RESULT |
+
+Distinct identity review:
+
+REPLACE_WITH_WHO_REVIEWED_USER_OR_WATCHER_WHAT_LOOKED_LIKE_THE_CREATOR_AND_VERDICT
 
 ## Correction attempts
 
@@ -36,4 +48,4 @@ REPLACE_WITH_UNAVAILABLE_CHECKS_AND_WHY
 
 ## Remaining gaps
 
-REPLACE_WITH_UNRESOLVED_FIDELITY_GAPS_AND_DEFECTS
+REPLACE_WITH_UNRESOLVED_PRINCIPLE_GAPS_SIGNATURE_DEFECTS_AND_OTHER_DEFECTS

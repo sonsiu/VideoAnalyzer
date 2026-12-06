@@ -1,11 +1,11 @@
 # Generated production skill contract
 
-The builder's output is a standalone package. It must not require access to this builder or the original chat to work.
+The builder's output is a standalone package. It must not require access to this builder or the original chat to work. It makes videos inspired by the references, within the [inspiration boundaries](inspiration-boundaries.md): it carries over principles, has its own identity, and never reproduces signatures.
 
 ## Package layout
 
 ```text
-<style-slug>/
+<identity-slug>/          # named after the chosen new identity, never the reference creator
   SKILL.md
   references/
     style-spec.md
@@ -22,7 +22,7 @@ The builder's output is a standalone package. It must not require access to this
     06-review/references/guide.md
   assets/
     starter-project/
-    reference-evidence/          # actual permitted frames/clips when available
+    reference-evidence/          # permitted frames/clips, labelled "reference only, do not reproduce"
     production/                 # actual reusable production assets when available
   scripts/                      # only useful, verified helpers
 ```
@@ -34,11 +34,11 @@ The production stages differ from this builder's analysis/assembly stages. Their
 ## Canonical files
 
 - `SKILL.md`: name/description frontmatter, invocation scope, required inputs, stage routing, parameter handling, render/review instructions, and limitations. Use host-neutral instructions and local relative links.
-- `style-spec.md`: shared style, evidence-backed exceptions, fixed characteristics, adjustable inputs, confidence, unresolved questions. Treat a single-reference characteristic as an exception unless the user deliberately adopts it.
-- `style-tokens.json`: reusable values, units, allowed ranges, derivation, evidence IDs, confidence, and lock status. Cover only applicable properties: layout, typography, color, animation, camera, sound. Separate measured values from estimates and proposed implementation values. Unknown source font/easing must not become a claimed identification.
+- `style-spec.md`: each rule's kind (principle, signature or surface detail), the signature do-not-use list, the new identity table, the distance level, shared style, evidence-backed exceptions, fixed characteristics, adjustable inputs, confidence, unresolved questions. Treat a single-reference characteristic as an exception unless the user deliberately adopts it.
+- `style-tokens.json`: reusable values, units, allowed ranges, derivation, evidence IDs, confidence, and lock status. Cover only applicable properties: layout, typography, color, animation, camera, sound. Separate measured values from estimates and proposed implementation values. Record each token's origin: from a principle, from the new identity, or reused from a reference surface detail (homage only). Unknown source font/easing must not become a claimed identification.
 - `evidence-index.json`: source inventory, timestamped observations, rule IDs, local evidence paths, confidence, disagreement and limitations. Follow the supplied JSON template's shape.
 - `production-plan.md`: chosen stack and versions actually checked, scene grammar, asset requirements, parameter constraints, exact preview/render commands tested, tool prerequisites, cost/permission dependencies, and reproduction recipe. If commands were not run, label them unverified.
-- `validation-report.md`: tested sequences, runtime settings, checks performed, side-by-side frame/motion findings, unresolved defects, reuse-test results, and current completion status. No fabricated scores or claimed review of inaccessible media.
+- `validation-report.md`: tested sequences, runtime settings, checks performed, whether each principle was achieved, the signature-free check, the distinct-identity review, side-by-side frame/motion findings, unresolved defects, reuse-test results, and current completion status. No fabricated scores or claimed review of inaccessible media.
 
 ## ID scheme
 
@@ -56,7 +56,7 @@ Evidence files follow the naming in the [inspection toolkit](inspection-toolkit.
 
 ## Each stage's references
 
-Use the supplied stage-reference template. Include inputs, outputs, relevant style/rule IDs, evidence links, a concrete example, permitted variation, failure cases, and acceptance criteria. Link canonical rules rather than duplicating them. Where a stage needs visual or motion evidence, include permitted frames/clips or exact source timestamps and explain how the future agent accesses them. A path to a creator's private computer is not a portable evidence source.
+Use the supplied stage-reference template. Include inputs, outputs, relevant style/rule IDs, evidence links, a concrete example, permitted variation, failure cases, and acceptance criteria. Link canonical rules rather than duplicating them. Guides teach principles and the new identity, and never instruct reproducing a signature. Where a stage needs visual or motion evidence, include permitted frames/clips or exact source timestamps and explain how the future agent accesses them. A path to a creator's private computer is not a portable evidence source.
 
 ## Starter project
 

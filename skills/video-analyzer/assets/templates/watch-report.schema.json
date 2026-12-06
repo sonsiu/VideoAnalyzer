@@ -1,0 +1,269 @@
+{
+  "type": "object",
+  "properties": {
+    "source_id": {
+      "type": "string"
+    },
+    "pass": {
+      "type": "string",
+      "enum": [
+        "overview",
+        "detail"
+      ]
+    },
+    "window_seconds": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "type": "number"
+        },
+        "end": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ]
+    },
+    "render_look": {
+      "type": "object",
+      "properties": {
+        "layers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "layer": {
+                "type": "string",
+                "enum": [
+                  "characters",
+                  "environment",
+                  "props",
+                  "graphics_overlays",
+                  "text",
+                  "camera_lens"
+                ]
+              },
+              "dimensionality": {
+                "type": "string",
+                "enum": [
+                  "2d",
+                  "2.5d",
+                  "3d",
+                  "live_action",
+                  "none",
+                  "unsure"
+                ]
+              },
+              "technique": {
+                "type": "string"
+              },
+              "cues": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "time": {
+                      "type": "number"
+                    },
+                    "cue": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "time",
+                    "cue"
+                  ]
+                }
+              },
+              "alternatives_ruled_out": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "layer",
+              "dimensionality",
+              "technique",
+              "cues",
+              "alternatives_ruled_out"
+            ]
+          }
+        }
+      },
+      "required": [
+        "layers"
+      ]
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "number"
+          },
+          "end": {
+            "type": "number"
+          },
+          "transition_in": {
+            "type": "string"
+          },
+          "framing": {
+            "type": "string"
+          },
+          "camera_motion": {
+            "type": "string"
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "action": {
+                  "type": "string"
+                },
+                "expression": {
+                  "type": "string"
+                },
+                "motion_style": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "label",
+                "action",
+                "motion_style"
+              ]
+            }
+          },
+          "onscreen_text": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "overlays": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "transition_in",
+          "framing",
+          "camera_motion",
+          "characters"
+        ]
+      }
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "voice": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "human",
+                "synthetic_tts",
+                "none",
+                "unsure"
+              ]
+            },
+            "type_evidence": {
+              "type": "string"
+            },
+            "gender": {
+              "type": "string"
+            },
+            "language_accent": {
+              "type": "string"
+            },
+            "delivery": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "type_evidence",
+            "delivery"
+          ]
+        },
+        "music": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start": {
+                "type": "number"
+              },
+              "end": {
+                "type": "number"
+              },
+              "genre_mood": {
+                "type": "string"
+              },
+              "instruments": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "genre_mood"
+            ]
+          }
+        },
+        "sound_effects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "time": {
+                "type": "number"
+              },
+              "description": {
+                "type": "string"
+              },
+              "synced_with": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "time",
+              "description"
+            ]
+          }
+        }
+      },
+      "required": [
+        "voice",
+        "music",
+        "sound_effects"
+      ]
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "source_id",
+    "pass",
+    "window_seconds",
+    "render_look",
+    "shots",
+    "audio",
+    "uncertainties"
+  ]
+}

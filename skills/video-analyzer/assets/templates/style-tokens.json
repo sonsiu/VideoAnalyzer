@@ -18,7 +18,8 @@
         "evidence_ids": [],
         "rule_ids": [],
         "confidence": "REPLACE_HIGH_MEDIUM_OR_LOW",
-        "lock": "REPLACE_FIXED_OR_ADJUSTABLE"
+        "lock": "REPLACE_FIXED_OR_ADJUSTABLE",
+        "origin": "REPLACE_PRINCIPLE_NEW_IDENTITY_OR_REFERENCE_SURFACE_HOMAGE_ONLY"
       }
     }
   }

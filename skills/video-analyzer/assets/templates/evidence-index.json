@@ -23,7 +23,7 @@
       "start_seconds": null,
       "end_seconds": null,
       "description": "REPLACE_OBSERVABLE_FINDING",
-      "classification": "observed",
+      "classification": "REPLACE_OBSERVED_INFERRED_USER_REPORTED_OR_GEMINI_REPORTED",
       "inspection_method": "REPLACE_ACTUAL_METHOD",
       "local_evidence_paths": [],
       "confidence": "REPLACE_HIGH_MEDIUM_OR_LOW",
@@ -34,6 +34,7 @@
   "rules": [
     {
       "id": "REPLACE_RULE_ID",
+      "kind": "REPLACE_PRINCIPLE_SIGNATURE_OR_SURFACE",
       "description": "REPLACE_REUSABLE_RULE",
       "classification": "inferred",
       "evidence_ids": [],
@@ -44,5 +45,12 @@
     }
   ],
   "limitations": [],
-  "unresolved_conflicts": []
+  "unresolved_conflicts": [],
+  "signatures": [
+    {
+      "description": "REPLACE_SIGNATURE",
+      "evidence_ids": [],
+      "replacement": "REPLACE_NEW_IDENTITY_ELEMENT"
+    }
+  ]
 }

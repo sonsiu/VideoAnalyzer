@@ -6,6 +6,8 @@ Write a narrowly scoped skill name/description so it activates for the intended 
 
 Populate each guide with actual findings from the supplied videos. Include relevant evidence/rule IDs, source timestamps, concrete examples, input/output expectations, and acceptance criteria. If evidence is absent, explain what is unknown and its effect on production. Do not present generic advice as a reference-derived finding.
 
+Guides teach the principles and the new identity. They never instruct reproducing a signature. Put the signature list in the generated skill as a do-not-use list, so future production can check against it. Label bundled reference evidence "reference only, do not reproduce".
+
 Keep canonical tokens and style rules in their shared files. Stage guides link them and add only stage-specific decisions. Do not create contradictory copies of timings or palettes.
 
 Build reusable scenes with content parameters rather than hardcoded reference wording. Put actual template code and reusable production assets under `assets/`; instruction prose and analysis belong in references. Avoid runtime downloads of original reference videos.

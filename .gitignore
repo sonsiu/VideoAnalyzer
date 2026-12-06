@@ -1,0 +1,6 @@
+# Test products from running the builder (not part of the video-analyzer skill)
+generated-skills/
+
+# Python caches
+__pycache__/
+*.pyc
