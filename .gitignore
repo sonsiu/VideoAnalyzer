@@ -4,3 +4,10 @@ generated-skills/
 # Python caches
 __pycache__/
 *.pyc
+
+# Local configuration and Python virtual environments
+.env
+.env.*
+!.env.example
+!.env.*.example
+.venv/
